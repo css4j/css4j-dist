@@ -3,7 +3,6 @@
 plugins {
 	id 'java-library'
 	id 'org.ajoberstar.grgit' version '5.3.2'
-	id 'org.gradlex.extra-java-module-info' version '1.14.2'
 }
 
 group = 'io.sf.carte'
@@ -17,13 +16,9 @@ dependencies {
 	implementation 'io.sf.jclf:jclf-linear3:1.0.0'
 	implementation 'org.dom4j:dom4j:2.1.5'
 	implementation 'org.slf4j:slf4j-api:2.0.17'
-	implementation 'nu.validator:htmlparser:1.4.16'
+	implementation 'io.github.carlosame:htmlparser:1.5'
 	implementation 'xmlpull:xmlpull:1.2.0'
 	implementation 'xpp3:xpp3_min:1.2.0'
-}
-
-extraJavaModuleInfo {
-	automaticModule('htmlparser-1.4.16.jar', 'htmlparser')
 }
 
 repositories {
@@ -37,6 +32,7 @@ repositories {
 		content {
 			includeGroup 'io.sf.carte'
 			includeGroup 'io.sf.jclf'
+			includeGroup 'io.github.carlosame'
 			includeGroup 'xmlpull'
 			includeGroup 'xpp3'
 		}
